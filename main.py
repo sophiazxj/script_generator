@@ -29,6 +29,6 @@ if submit:
     st.subheader("🔥 标题：")
     st.write(title)
     st.subheader("📝 视频脚本：")
-    st.write(script)
-    with st.expander("维基百科搜索结果 👀"):
-        st.write(search_result)
+    # st.write(script)
+    # with st.expander("维基百科搜索结果 👀"):
+    #     st.write(search_result)
